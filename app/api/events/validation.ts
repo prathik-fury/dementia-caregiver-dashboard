@@ -1,5 +1,5 @@
-export type EventPayload={event_type:'normal_speech'|'background_noise'|'shouting'|'screaming'|'movement'|'emergency'|'device_online'|'device_offline';confidence:number|null;detail:string};
-const types=['normal_speech','background_noise','shouting','screaming','movement','emergency','device_online','device_offline'];
+export type EventPayload={event_type:'normal_speech'|'background_noise'|'shouting'|'screaming'|'movement'|'fall_detected'|'emergency'|'device_online'|'device_offline';confidence:number|null;detail:string};
+const types=['normal_speech','background_noise','shouting','screaming','movement','fall_detected','emergency','device_online','device_offline'];
 export function z(value:unknown):EventPayload|null{
  if(!value || typeof value!=='object'||Array.isArray(value))return null;
  const x=value as Record<string,unknown>;
